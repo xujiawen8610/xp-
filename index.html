@@ -3,20 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>XP(性癖)分析器</title>
+    <title>氛围感人格测试</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main class="page">
       <header class="hero">
-        <div class="badge">XP Analyzer</div>
-        <h1>XP(性癖)分析器</h1>
-        <p class="subtitle">从二次元角色偏好，生成一份带点吐槽的趣味画像。</p>
+        <div class="badge">Vibe Persona Test</div>
+        <h1>氛围感人格测试</h1>
+        <p class="subtitle">从日常偏好出发，生成一份轻松又有细节的氛围画像。</p>
       </header>
 
       <section class="card">
         <div class="card-header">
-          <h2>请选择你对每个角色的感觉</h2>
+          <h2>请选择你对每个场景的感觉</h2>
           <p class="hint">必须全部选择后才可以提交。</p>
         </div>
 
@@ -26,21 +26,20 @@
           <span>无感</span>
           <span>比较喜欢</span>
           <span>非常喜欢</span>
-          <span>不认识</span>
+          <span>没体验</span>
         </div>
 
         <div id="character-list" class="list"></div>
 
         <div class="actions">
           <button id="submit-btn" class="primary" disabled>提交分析</button>
-          <div id="status" class="status">还差 <span id="remain-count"></span> 个角色未选择</div>
+          <div id="status" class="status">还差 <span id="remain-count"></span> 个条目未选择</div>
         </div>
       </section>
 
       <section class="card result">
         <div class="card-header">
-          <h2>模型输出</h2>
-          <p class="hint">仅供娱乐，别太当真。</p>
+          <h2>你的人格</h2>
         </div>
         <div id="result" class="result-box">等待提交...</div>
       </section>
